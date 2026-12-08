@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "../dist/types/editor",
+    "tsBuildInfoFile": "../dist/types/editor/tsconfig.tsbuildinfo",
+    "customConditions": [
+      "browser"
+    ],
+    "rootDir": "../editor/src"
+  },
+  "include": [
+    "../editor/src/**/*"
+  ],
+  "exclude": [],
+  "references": [
+    {
+      "path": "./tsconfig.client.json"
+    },
+    {
+      "path": "./tsconfig.shared.json"
+    }
+  ]
+}

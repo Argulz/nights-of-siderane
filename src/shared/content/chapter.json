@@ -1,0 +1,586 @@
+{
+  "id": "siderane-1",
+  "radicals": [
+    {
+      "id": "star",
+      "meaning": "star",
+      "path": "M22 22 L40 60 L58 22"
+    },
+    {
+      "id": "place",
+      "meaning": "place",
+      "path": "M24 14 H56 L66 40 L56 66 H24 L14 40 Z"
+    },
+    {
+      "id": "vault",
+      "meaning": "vault",
+      "path": "M20 62 V20 H60"
+    },
+    {
+      "id": "edge",
+      "meaning": "edge",
+      "path": "M34 14 L48 40 L34 66"
+    },
+    {
+      "id": "touch",
+      "meaning": "touch",
+      "path": "M26 32 H54 M26 48 H54"
+    },
+    {
+      "id": "void",
+      "meaning": "nothing",
+      "path": "M22 22 H58 V58 H22 V38 H42"
+    },
+    {
+      "id": "link",
+      "meaning": "the one that",
+      "path": "M20 30 Q40 8 60 30 M20 50 Q40 72 60 50"
+    },
+    {
+      "id": "crescent",
+      "meaning": "moon",
+      "path": "M24 20 V60 M40 20 V60 M56 20 V60"
+    },
+    {
+      "id": "person",
+      "meaning": "person",
+      "path": "M20 58 L40 22 L60 58 Z"
+    },
+    {
+      "id": "eye",
+      "meaning": "sight",
+      "path": "M22 22 H58 V58 H22 Z M22 22 L58 58"
+    },
+    {
+      "id": "motion",
+      "meaning": "motion",
+      "path": "M22 22 L58 58 M58 22 L22 58"
+    },
+    {
+      "id": "high",
+      "meaning": "high",
+      "path": "M26 60 L54 20 M30 34 H46"
+    },
+    {
+      "id": "low",
+      "meaning": "low",
+      "path": "M26 20 L54 60 M36 46 H52"
+    },
+    {
+      "id": "ray",
+      "meaning": "light",
+      "path": "M40 16 L62 40 L40 64 L18 40 Z M40 30 V50"
+    },
+    {
+      "id": "small",
+      "meaning": "small",
+      "path": "M58 28 H24 V52 H58"
+    },
+    {
+      "id": "turn",
+      "meaning": "turning",
+      "path": "M16 40 Q28 16 40 40 T64 40"
+    },
+    {
+      "id": "voice",
+      "meaning": "voice",
+      "path": "M28 32 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 M22 60 H58"
+    },
+    {
+      "id": "step",
+      "meaning": "walking",
+      "path": "M18 58 H34 V22 H46 V58 H62"
+    },
+    {
+      "id": "many",
+      "meaning": "several",
+      "path": "M18 40 a22 22 0 1 0 44 0 a22 22 0 1 0 -44 0"
+    }
+  ],
+  "words": [
+    {
+      "id": "star",
+      "kind": "noun",
+      "en": "star",
+      "enAlt": "stars",
+      "category": "sky",
+      "radicals": [
+        "star"
+      ]
+    },
+    {
+      "id": "moon",
+      "kind": "noun",
+      "en": "moon",
+      "enAlt": "moons",
+      "category": "sky",
+      "radicals": [
+        "crescent"
+      ]
+    },
+    {
+      "id": "sun",
+      "kind": "noun",
+      "en": "sun",
+      "enAlt": "suns",
+      "category": "sky",
+      "radicals": [
+        "ray"
+      ]
+    },
+    {
+      "id": "sky",
+      "kind": "noun",
+      "en": "sky",
+      "enAlt": "skies",
+      "category": "sky",
+      "radicals": [
+        "vault",
+        "star"
+      ],
+      "arrangement": "stack"
+    },
+    {
+      "id": "comet",
+      "kind": "noun",
+      "en": "comet",
+      "enAlt": "comets",
+      "category": "sky",
+      "radicals": [
+        "star",
+        "motion"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "night",
+      "kind": "noun",
+      "en": "night",
+      "enAlt": "nights",
+      "category": "time",
+      "radicals": [
+        "vault",
+        "void"
+      ],
+      "arrangement": "stack"
+    },
+    {
+      "id": "dawn",
+      "kind": "noun",
+      "en": "dawn",
+      "enAlt": "dawns",
+      "category": "light",
+      "radicals": [
+        "ray",
+        "low"
+      ],
+      "arrangement": "stack"
+    },
+    {
+      "id": "city",
+      "kind": "noun",
+      "en": "city",
+      "enAlt": "cities",
+      "category": "place",
+      "radicals": [
+        "place",
+        "star"
+      ],
+      "arrangement": "enclose"
+    },
+    {
+      "id": "tower",
+      "kind": "noun",
+      "en": "tower",
+      "enAlt": "towers",
+      "category": "place",
+      "radicals": [
+        "place",
+        "high"
+      ],
+      "arrangement": "enclose"
+    },
+    {
+      "id": "well",
+      "kind": "noun",
+      "en": "well",
+      "enAlt": "wells",
+      "category": "place",
+      "radicals": [
+        "place",
+        "low"
+      ],
+      "arrangement": "enclose"
+    },
+    {
+      "id": "gate",
+      "kind": "noun",
+      "en": "gate",
+      "enAlt": "gates",
+      "category": "place",
+      "radicals": [
+        "place",
+        "edge"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "man",
+      "kind": "noun",
+      "en": "man",
+      "enAlt": "men",
+      "category": "person",
+      "radicals": [
+        "person"
+      ]
+    },
+    {
+      "id": "keeper",
+      "kind": "noun",
+      "en": "keeper",
+      "enAlt": "keepers",
+      "category": "person",
+      "radicals": [
+        "person",
+        "eye"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "astronomer",
+      "kind": "noun",
+      "en": "astronomer",
+      "enAlt": "astronomers",
+      "category": "person",
+      "radicals": [
+        "person",
+        "star"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "child",
+      "kind": "noun",
+      "en": "child",
+      "enAlt": "children",
+      "category": "person",
+      "radicals": [
+        "person",
+        "small"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "rise",
+      "kind": "verb",
+      "en": "rises",
+      "enAlt": "rise",
+      "subjects": [
+        "sky",
+        "light"
+      ],
+      "radicals": [
+        "motion",
+        "high"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "fall",
+      "kind": "verb",
+      "en": "falls",
+      "enAlt": "fall",
+      "subjects": [
+        "sky",
+        "person",
+        "time"
+      ],
+      "radicals": [
+        "motion",
+        "low"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "turn",
+      "kind": "verb",
+      "en": "turns",
+      "enAlt": "turn",
+      "subjects": [
+        "sky"
+      ],
+      "radicals": [
+        "turn"
+      ]
+    },
+    {
+      "id": "watch",
+      "kind": "verb",
+      "en": "watches",
+      "enAlt": "watch",
+      "subjects": [
+        "person"
+      ],
+      "objects": [
+        "sky",
+        "place",
+        "person",
+        "time",
+        "light"
+      ],
+      "radicals": [
+        "eye"
+      ]
+    },
+    {
+      "id": "sleep",
+      "kind": "verb",
+      "en": "sleeps",
+      "enAlt": "sleep",
+      "subjects": [
+        "person",
+        "place"
+      ],
+      "radicals": [
+        "eye",
+        "low"
+      ],
+      "arrangement": "stack"
+    },
+    {
+      "id": "light",
+      "kind": "verb",
+      "en": "lights",
+      "enAlt": "light",
+      "subjects": [
+        "person"
+      ],
+      "objects": [
+        "sky"
+      ],
+      "radicals": [
+        "touch",
+        "star"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "follow",
+      "kind": "verb",
+      "en": "follows",
+      "enAlt": "follow",
+      "subjects": [
+        "person"
+      ],
+      "objects": [
+        "sky",
+        "person"
+      ],
+      "radicals": [
+        "step",
+        "eye"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "speak",
+      "kind": "verb",
+      "en": "speaks",
+      "enAlt": "speak",
+      "subjects": [
+        "person"
+      ],
+      "radicals": [
+        "voice"
+      ]
+    },
+    {
+      "id": "border",
+      "kind": "verb",
+      "en": "borders",
+      "enAlt": "border",
+      "subjects": [
+        "place"
+      ],
+      "objects": [
+        "sky",
+        "place"
+      ],
+      "radicals": [
+        "edge",
+        "touch"
+      ],
+      "arrangement": "beside"
+    },
+    {
+      "id": "not",
+      "kind": "marker",
+      "en": "not",
+      "radicals": [
+        "void"
+      ]
+    },
+    {
+      "id": "that",
+      "kind": "marker",
+      "en": "that",
+      "radicals": [
+        "link"
+      ]
+    },
+    {
+      "id": "many",
+      "kind": "marker",
+      "en": "many",
+      "radicals": [
+        "many"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "order",
+      "pattern": "osv"
+    },
+    {
+      "id": "pluralSubject",
+      "marker": "many"
+    },
+    {
+      "id": "pluralObject",
+      "marker": "many"
+    },
+    {
+      "id": "negation",
+      "marker": "not"
+    },
+    {
+      "id": "that",
+      "marker": "that"
+    }
+  ],
+  "initial": [
+    "order",
+    "moon",
+    "star",
+    "sun",
+    "man",
+    "rise",
+    "fall",
+    "watch"
+  ],
+  "steps": [
+    {
+      "id": 1,
+      "type": "walk",
+      "scene": "milestone",
+      "novelty": {
+        "kind": "word",
+        "id": "city"
+      },
+      "situation": "You wake on a cold road. On a milestone, the city dreams in marks you cannot read."
+    },
+    {
+      "id": 2,
+      "type": "walk",
+      "scene": "arch",
+      "novelty": {
+        "kind": "word",
+        "id": "gate"
+      },
+      "situation": "Beyond the first houses, the dream spills over a great arch."
+    },
+    {
+      "id": 3,
+      "type": "walk",
+      "scene": "tower",
+      "novelty": {
+        "kind": "word",
+        "id": "tower"
+      },
+      "situation": "A tower leans over the street. Tonight the city dreams on its base."
+    },
+    {
+      "id": 4,
+      "type": "encounter",
+      "scene": "lamplighter",
+      "situation": "The lamplighter points upward and speaks the city’s dream aloud:",
+      "novelty": {
+        "kind": "word",
+        "id": "star"
+      },
+      "gift": "The lamplighter smiles and hands you a page, folded small. It is in the stranger’s hand: “The lamplighter cannot read the dreams either, I think. But she lights the way for anyone who tries. If you met her, you are on the right road. Keep the lamp burning.”"
+    },
+    {
+      "id": 5,
+      "type": "walk",
+      "scene": "shutter",
+      "novelty": {
+        "kind": "word",
+        "id": "well"
+      },
+      "situation": "A notice is nailed to a closed shutter, beside an old well. Its ink is still moving."
+    },
+    {
+      "id": 6,
+      "type": "walk",
+      "scene": "steps",
+      "novelty": {
+        "kind": "word",
+        "id": "astronomer"
+      },
+      "situation": "On the observatory steps, the dream shines on a brass plate."
+    },
+    {
+      "id": 7,
+      "type": "walk",
+      "scene": "wall",
+      "novelty": {
+        "kind": "word",
+        "id": "sky"
+      },
+      "situation": "A chart of the sky covers a long wall. Tonight a line of the dream runs beneath it."
+    },
+    {
+      "id": 8,
+      "type": "trial",
+      "scene": "gate",
+      "situation": "The observatory gate opens only to the city’s own script. Write what it dreams:",
+      "novelty": {
+        "kind": "word",
+        "id": "watch"
+      }
+    },
+    {
+      "id": 9,
+      "type": "walk",
+      "scene": "bench",
+      "novelty": {
+        "kind": "word",
+        "id": "night"
+      },
+      "situation": "As the lamps go out, the dream settles on a bench."
+    },
+    {
+      "id": 10,
+      "type": "encounter",
+      "scene": "keeper",
+      "situation": "The keeper of hours listens to the city dreaming, and repeats:",
+      "novelty": {
+        "kind": "word",
+        "id": "man"
+      },
+      "gift": "The keeper of hours gives you the last page, kept all this time: “I reached the Rosette. It shone for every word I said, and then it opened, like the ground did the night I fell. I do not know where it leads. If you are reading this, I went through. Follow me.”"
+    }
+  ],
+  "thresholds": {
+    "walk": 0.4,
+    "encounter": 0.55,
+    "trial": 0.65
+  },
+  "smallCommunity": {
+    "maxPlayers": 20,
+    "minSolvers": 2
+  },
+  "notebookScore": 3
+}
